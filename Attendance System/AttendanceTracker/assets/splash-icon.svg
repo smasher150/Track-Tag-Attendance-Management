@@ -1,0 +1,31 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="100" fill="#667eea"/>
+  
+  <!-- Inner Circle -->
+  <circle cx="100" cy="100" r="80" fill="#764ba2"/>
+  
+  <!-- Clock Face -->
+  <circle cx="100" cy="100" r="60" fill="white" opacity="0.9"/>
+  
+  <!-- Clock Center -->
+  <circle cx="100" cy="100" r="4" fill="#667eea"/>
+  
+  <!-- Hour Hand -->
+  <line x1="100" y1="100" x2="100" y2="70" stroke="#667eea" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Minute Hand -->
+  <line x1="100" y1="100" x2="120" y2="100" stroke="#667eea" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Clock Numbers -->
+  <text x="100" y="45" text-anchor="middle" fill="#667eea" font-family="Arial, sans-serif" font-size="12" font-weight="bold">12</text>
+  <text x="155" y="105" text-anchor="middle" fill="#667eea" font-family="Arial, sans-serif" font-size="12" font-weight="bold">3</text>
+  <text x="100" y="165" text-anchor="middle" fill="#667eea" font-family="Arial, sans-serif" font-size="12" font-weight="bold">6</text>
+  <text x="45" y="105" text-anchor="middle" fill="#667eea" font-family="Arial, sans-serif" font-size="12" font-weight="bold">9</text>
+  
+  <!-- Check Mark -->
+  <path d="M 60 100 L 85 125 L 140 70" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- App Name -->
+  <text x="100" y="180" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">MarkMe</text>
+</svg>
